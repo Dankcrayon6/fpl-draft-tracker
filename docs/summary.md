@@ -1,25 +1,23 @@
-⚽ FPL Draft Round 2 — GW11 wrap
+⚽ FPL Draft Round 2 — GW12 wrap
 
-🔝 Top score: Aidan 44
-🪣 Wooden spoon: Harry 34
+🔝 Top score: Jono 51
+🪣 Wooden spoon: Julius 32
 
 📊 Table
-1. Aidan — 551 (44 this GW)
-2. Harry — 517 (34 this GW)
-3. Bronson — 494 (39 this GW)
-4. Jono — 489 (39 this GW)
-5. Rory — 475 (38 this GW)
-6. Dilan — 466 (40 this GW)
-7. Campbell — 421 (40 this GW)
-8. Julius — 390 (36 this GW)
+1. Aidan — 589 (38 this GW)
+2. Harry — 560 (43 this GW)
+3. Bronson — 541 (47 this GW)
+4. Jono — 540 (51 this GW)
+5. Rory — 525 (50 this GW)
+6. Dilan — 515 (49 this GW)
+7. Campbell — 465 (44 this GW)
+8. Julius — 422 (32 this GW)
 
 🏆 Minor prizes
 • None this week
 
 🍺 Minor forfeits
-• Harry: 12+ point player on the bench and not subbed on — Hill 14 left on bench → Take 1 shot
-• Rory: 12+ point player on the bench and not subbed on — McBurnie 13 left on bench → Take 1 shot
-• Harry: Bench scores 20+ points — bench 23 pts (Kelleher 6, Hill 14, E.Le Fée 3, Saliba 0) → Take 1 shot
-• Rory: Bench scores 20+ points — bench 25 pts (A.Becker 7, Justin 4, McBurnie 13, Wissa 1) → Take 1 shot
-• Jono: Four or more starters get carded — 4 carded: Donnarumma, Maatsen, Kudus, Barcola → Take 5 sips
-• Harry: Any squad player gets a red card (not GK) — Tarkowski sent off → Take 4 sips
+• Dilan: Both GKs score 1 or fewer points — Lammens 0, Sels 1 → Take 1 shot
+• Rory: Any squad player gets a red card (not GK) — Kluivert sent off → Take 4 sips
+• Dilan: 2+ starters (not subbed off) score 0 or less — Lammens 0, Cash 0 → Take 4 sips
+• Rory: 2+ starters (not subbed off) score 0 or less — Calafiori 0, Kostoulas 0 → Take 4 sips

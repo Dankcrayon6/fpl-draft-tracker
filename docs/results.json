@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T09:11:20.101927+10:00",
+ "updated": "2026-12-05T08:24:57.697466+10:00",
  "finished_gws": [
   1,
   2,
@@ -12,7 +12,8 @@
   9,
   10,
   11,
-  12
+  12,
+  13
  ],
  "hits": [
   {
@@ -571,6 +572,24 @@
    "entry_id": 55429,
    "drafter": "Rory",
    "detail": "Calafiori 0, Kostoulas 0",
+   "share": 1.0
+  },
+  {
+   "kind": "forfeit",
+   "rule": "f_25_or_less",
+   "gw": 13,
+   "entry_id": 55424,
+   "drafter": "Aidan",
+   "detail": "24 pts",
+   "share": 1.0
+  },
+  {
+   "kind": "forfeit",
+   "rule": "f_25_or_less",
+   "gw": 13,
+   "entry_id": 55425,
+   "drafter": "Jono",
+   "detail": "25 pts",
    "share": 1.0
   }
  ],

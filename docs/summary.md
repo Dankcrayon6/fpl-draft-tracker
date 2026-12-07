@@ -1,21 +1,21 @@
-⚽ FPL Draft Round 2 — GW13 wrap
+⚽ FPL Draft Round 2 — GW14 wrap
 
-🔝 Top score: Campbell 56
-🪣 Wooden spoon: Aidan 24
+🔝 Top score: Harry 60
+🪣 Wooden spoon: Bronson 21
 
 📊 Table
-1. Aidan — 613 (24 this GW)
-2. Harry — 595 (35 this GW)
-3. Bronson — 570 (29 this GW)
-4. Rory — 568 (43 this GW)
-5. Jono — 565 (25 this GW)
-6. Dilan — 556 (41 this GW)
-7. Campbell — 521 (56 this GW)
-8. Julius — 448 (26 this GW)
+1. Aidan — 662 (49 this GW)
+2. Harry — 655 (60 this GW)
+3. Rory — 601 (33 this GW)
+4. Jono — 600 (35 this GW)
+5. Dilan — 596 (40 this GW)
+6. Bronson — 591 (21 this GW)
+7. Campbell — 557 (36 this GW)
+8. Julius — 474 (26 this GW)
 
 🏆 Minor prizes
 • None this week
 
 🍺 Minor forfeits
-• Aidan: Score 25 points or less in a Gameweek — 24 pts → Take 5 sips
-• Jono: Score 25 points or less in a Gameweek — 25 pts → Take 5 sips
+• Bronson: Score 25 points or less in a Gameweek — 21 pts → Take 5 sips
+• Jono: Any squad player gets a red card (not GK) — Barcola sent off → Take 4 sips

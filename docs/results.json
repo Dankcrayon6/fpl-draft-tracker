@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T08:19:24.285193+10:00",
+ "updated": "2026-12-08T08:33:00.374389+10:00",
  "finished_gws": [
   1,
   2,
@@ -13,7 +13,8 @@
   10,
   11,
   12,
-  13
+  13,
+  14
  ],
  "hits": [
   {
@@ -590,6 +591,24 @@
    "entry_id": 55425,
    "drafter": "Jono",
    "detail": "25 pts",
+   "share": 1.0
+  },
+  {
+   "kind": "forfeit",
+   "rule": "f_25_or_less",
+   "gw": 14,
+   "entry_id": 55428,
+   "drafter": "Bronson",
+   "detail": "21 pts",
+   "share": 1.0
+  },
+  {
+   "kind": "forfeit",
+   "rule": "f_squad_red",
+   "gw": 14,
+   "entry_id": 55425,
+   "drafter": "Jono",
+   "detail": "Barcola sent off",
    "share": 1.0
   }
  ],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:38:36.029827+10:00",
+ "updated": "2026-12-16T01:36:12.878682+10:00",
  "finished_gws": [
   1,
   2,
@@ -14,7 +14,8 @@
   11,
   12,
   13,
-  14
+  14,
+  15
  ],
  "hits": [
   {
@@ -609,6 +610,96 @@
    "entry_id": 55425,
    "drafter": "Jono",
    "detail": "Barcola sent off",
+   "share": 1.0
+  },
+  {
+   "kind": "forfeit",
+   "rule": "f_bench_20",
+   "gw": 15,
+   "entry_id": 55426,
+   "drafter": "Dilan",
+   "detail": "bench 25 pts (Kelleher 11, Isidor 6, Gudmundsson 8, Strand Larsen 0)",
+   "share": 1.0
+  },
+  {
+   "kind": "forfeit",
+   "rule": "f_both_gk_1",
+   "gw": 15,
+   "entry_id": 55430,
+   "drafter": "Harry",
+   "detail": "Kinsky 0, Sels 1",
+   "share": 1.0
+  },
+  {
+   "kind": "forfeit",
+   "rule": "f_own_goal",
+   "gw": 15,
+   "entry_id": 55430,
+   "drafter": "Harry",
+   "detail": "Kinsky OG",
+   "share": 1.0
+  },
+  {
+   "kind": "forfeit",
+   "rule": "f_three_zero",
+   "gw": 15,
+   "entry_id": 55430,
+   "drafter": "Harry",
+   "detail": "Kinsky 0, Pedro Porro 0, Murillo 0",
+   "share": 1.0
+  },
+  {
+   "kind": "forfeit",
+   "rule": "f_two_zero",
+   "gw": 15,
+   "entry_id": 55430,
+   "drafter": "Harry",
+   "detail": "Kinsky 0, Pedro Porro 0, Murillo 0",
+   "share": 1.0
+  },
+  {
+   "kind": "prize",
+   "rule": "p_80_plus",
+   "gw": 15,
+   "entry_id": 55428,
+   "drafter": "Bronson",
+   "detail": "90 pts",
+   "share": 1.0
+  },
+  {
+   "kind": "prize",
+   "rule": "p_hattrick",
+   "gw": 15,
+   "entry_id": 55428,
+   "drafter": "Bronson",
+   "detail": "N.Jackson hattrick",
+   "share": 1.0
+  },
+  {
+   "kind": "prize",
+   "rule": "p_mid_30",
+   "gw": 15,
+   "entry_id": 55428,
+   "drafter": "Bronson",
+   "detail": "MIDs 43 pts (Rogers 10, \u00d8degaard 15, Kluivert 5, Alysson 13)",
+   "share": 1.0
+  },
+  {
+   "kind": "prize",
+   "rule": "p_mid_30",
+   "gw": 15,
+   "entry_id": 55426,
+   "drafter": "Dilan",
+   "detail": "MIDs 30 pts (Gibbs-White 2, Dewsbury-Hall 2, Manzambi 11, Neto 9, O.Dango 6)",
+   "share": 1.0
+  },
+  {
+   "kind": "prize",
+   "rule": "p_three_12s",
+   "gw": 15,
+   "entry_id": 55428,
+   "drafter": "Bronson",
+   "detail": "\u00d8degaard 15, Alysson 13, N.Jackson 20",
    "share": 1.0
   }
  ],

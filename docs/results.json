@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:49:27.796875+10:00",
+ "updated": "2026-12-23T11:36:52.907044+10:00",
  "finished_gws": [
   1,
   2,
@@ -15,7 +15,8 @@
   12,
   13,
   14,
-  15
+  15,
+  16
  ],
  "hits": [
   {
@@ -700,6 +701,51 @@
    "entry_id": 55428,
    "drafter": "Bronson",
    "detail": "\u00d8degaard 15, Alysson 13, N.Jackson 20",
+   "share": 1.0
+  },
+  {
+   "kind": "forfeit",
+   "rule": "f_both_gk_1",
+   "gw": 16,
+   "entry_id": 55424,
+   "drafter": "Aidan",
+   "detail": "Roefs 1, Martinez 1",
+   "share": 1.0
+  },
+  {
+   "kind": "forfeit",
+   "rule": "f_gk_red",
+   "gw": 16,
+   "entry_id": 55426,
+   "drafter": "Dilan",
+   "detail": "Kelleher sent off",
+   "share": 1.0
+  },
+  {
+   "kind": "forfeit",
+   "rule": "f_missed_pen",
+   "gw": 16,
+   "entry_id": 55430,
+   "drafter": "Harry",
+   "detail": "Calvert-Lewin missed pen",
+   "share": 1.0
+  },
+  {
+   "kind": "prize",
+   "rule": "p_def_35",
+   "gw": 16,
+   "entry_id": 55429,
+   "drafter": "Rory",
+   "detail": "DEFs 36 pts (Bogle 7, Elvedi 5, Thiaw 2, Hume 8, De Cuyper 14)",
+   "share": 1.0
+  },
+  {
+   "kind": "prize",
+   "rule": "p_mid_30",
+   "gw": 16,
+   "entry_id": 55428,
+   "drafter": "Bronson",
+   "detail": "MIDs 37 pts (Rogers 2, \u00d8degaard 2, Kluivert 2, Alysson 15, Gomez 16)",
    "share": 1.0
   }
  ],

@@ -1,28 +1,23 @@
-⚽ FPL Draft Round 2 — GW15 wrap
+⚽ FPL Draft Round 2 — GW16 wrap
 
-🔝 Top score: Bronson 90
-🪣 Wooden spoon: Harry 31
+🔝 Top score: Rory 70
+🪣 Wooden spoon: Aidan 40
 
 📊 Table
-1. Aidan — 699 (37 this GW)
-2. Harry — 686 (31 this GW)
-3. Bronson — 681 (90 this GW)
-4. Dilan — 656 (60 this GW)
-5. Rory — 656 (55 this GW)
-6. Jono — 636 (36 this GW)
-7. Campbell — 596 (39 this GW)
-8. Julius — 518 (44 this GW)
+1. Bronson — 742 (61 this GW)
+2. Aidan — 739 (40 this GW)
+3. Harry — 737 (51 this GW)
+4. Rory — 726 (70 this GW)
+5. Dilan — 700 (44 this GW)
+6. Jono — 681 (45 this GW)
+7. Campbell — 650 (54 this GW)
+8. Julius — 563 (45 this GW)
 
 🏆 Minor prizes
-• Bronson: Score 80+ points in a Gameweek — 90 pts → Give out 5 sips
-• Bronson: Any player (who counted) scores a hattrick — N.Jackson hattrick → Give out 5 sips
-• Bronson: Starting midfielders combine for 30+ points — MIDs 43 pts (Rogers 10, Ødegaard 15, Kluivert 5, Alysson 13) → Give out 7 sips
-• Dilan: Starting midfielders combine for 30+ points — MIDs 30 pts (Gibbs-White 2, Dewsbury-Hall 2, Manzambi 11, Neto 9, O.Dango 6) → Give out 7 sips
-• Bronson: 3 starting players score 12+ points in the same Gameweek — Ødegaard 15, Alysson 13, N.Jackson 20 → Chooses three other players to drink a 1/2 cup of Goon
+• Rory: Starting defenders combine for 35+ points — DEFs 36 pts (Bogle 7, Elvedi 5, Thiaw 2, Hume 8, De Cuyper 14) → Give out 7 sips
+• Bronson: Starting midfielders combine for 30+ points — MIDs 37 pts (Rogers 2, Ødegaard 2, Kluivert 2, Alysson 15, Gomez 16) → Give out 7 sips
 
 🍺 Minor forfeits
-• Dilan: Bench scores 20+ points — bench 25 pts (Kelleher 11, Isidor 6, Gudmundsson 8, Strand Larsen 0) → Take 1 shot
-• Harry: Both GKs score 1 or fewer points — Kinsky 0, Sels 1 → Take 1 shot
-• Harry: Any player (who counted) scores an own goal — Kinsky OG → Take 4 sips
-• Harry: 3+ starters (not subbed off) score 0 or less — Kinsky 0, Pedro Porro 0, Murillo 0 → Drink a 1/2 cup of Goon
-• Harry: 2+ starters (not subbed off) score 0 or less — Kinsky 0, Pedro Porro 0, Murillo 0 → Take 4 sips
+• Aidan: Both GKs score 1 or fewer points — Roefs 1, Martinez 1 → Take 1 shot
+• Dilan: Starting GK gets a red card — Kelleher sent off → Drink a 1/2 cup of Goon
+• Harry: Starting player misses a penalty (GW10 onwards) — Calvert-Lewin missed pen → Take 4 sips

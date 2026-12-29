@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:30:29.038417+10:00",
+ "updated": "2026-12-29T13:54:55.667672+10:00",
  "finished_gws": [
   1,
   2,
@@ -16,7 +16,8 @@
   13,
   14,
   15,
-  16
+  16,
+  17
  ],
  "hits": [
   {
@@ -746,6 +747,33 @@
    "entry_id": 55428,
    "drafter": "Bronson",
    "detail": "MIDs 37 pts (Rogers 2, \u00d8degaard 2, Kluivert 2, Alysson 15, Gomez 16)",
+   "share": 1.0
+  },
+  {
+   "kind": "prize",
+   "rule": "p_50_three_in_row",
+   "gw": 17,
+   "entry_id": 55428,
+   "drafter": "Bronson",
+   "detail": "GW15-17 all 50+",
+   "share": 1.0
+  },
+  {
+   "kind": "prize",
+   "rule": "p_hattrick",
+   "gw": 17,
+   "entry_id": 55425,
+   "drafter": "Jono",
+   "detail": "Jo\u00e3o Pedro hattrick",
+   "share": 1.0
+  },
+  {
+   "kind": "prize",
+   "rule": "p_mid_30",
+   "gw": 17,
+   "entry_id": 55425,
+   "drafter": "Jono",
+   "detail": "MIDs 30 pts (Wirtz 1, Semenyo 2, Rashford 11, Hinshelwood 16)",
    "share": 1.0
   }
  ],

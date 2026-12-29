@@ -1,23 +1,22 @@
-⚽ FPL Draft Round 2 — GW16 wrap
+⚽ FPL Draft Round 2 — GW17 wrap
 
-🔝 Top score: Rory 70
-🪣 Wooden spoon: Aidan 40
+🔝 Top score: Julius 74
+🪣 Wooden spoon: Harry 33
 
 📊 Table
-1. Bronson — 742 (61 this GW)
-2. Aidan — 739 (40 this GW)
-3. Harry — 737 (51 this GW)
-4. Rory — 726 (70 this GW)
-5. Dilan — 700 (44 this GW)
-6. Jono — 681 (45 this GW)
-7. Campbell — 650 (54 this GW)
-8. Julius — 563 (45 this GW)
+1. Bronson — 794 (52 this GW)
+2. Aidan — 778 (39 this GW)
+3. Harry — 770 (33 this GW)
+4. Rory — 760 (34 this GW)
+5. Jono — 738 (57 this GW)
+6. Dilan — 737 (37 this GW)
+7. Campbell — 685 (35 this GW)
+8. Julius — 637 (74 this GW)
 
 🏆 Minor prizes
-• Rory: Starting defenders combine for 35+ points — DEFs 36 pts (Bogle 7, Elvedi 5, Thiaw 2, Hume 8, De Cuyper 14) → Give out 7 sips
-• Bronson: Starting midfielders combine for 30+ points — MIDs 37 pts (Rogers 2, Ødegaard 2, Kluivert 2, Alysson 15, Gomez 16) → Give out 7 sips
+• Bronson: 50+ points for 3 Gameweeks in a row — GW15-17 all 50+ → Give out a 3/4 cup of Goon
+• Jono: Any player (who counted) scores a hattrick — João Pedro hattrick → Give out 5 sips
+• Jono: Starting midfielders combine for 30+ points — MIDs 30 pts (Wirtz 1, Semenyo 2, Rashford 11, Hinshelwood 16) → Give out 7 sips
 
 🍺 Minor forfeits
-• Aidan: Both GKs score 1 or fewer points — Roefs 1, Martinez 1 → Take 1 shot
-• Dilan: Starting GK gets a red card — Kelleher sent off → Drink a 1/2 cup of Goon
-• Harry: Starting player misses a penalty (GW10 onwards) — Calvert-Lewin missed pen → Take 4 sips
+• Clean week, somehow

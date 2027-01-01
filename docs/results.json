@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:51:20.498887+10:00",
+ "updated": "2027-01-01T12:00:39.198176+10:00",
  "finished_gws": [
   1,
   2,
@@ -17,7 +17,8 @@
   14,
   15,
   16,
-  17
+  17,
+  18
  ],
  "hits": [
   {
@@ -774,6 +775,105 @@
    "entry_id": 55425,
    "drafter": "Jono",
    "detail": "MIDs 30 pts (Wirtz 1, Semenyo 2, Rashford 11, Hinshelwood 16)",
+   "share": 1.0
+  },
+  {
+   "kind": "forfeit",
+   "rule": "f_25_or_less",
+   "gw": 18,
+   "entry_id": 55427,
+   "drafter": "Julius",
+   "detail": "23 pts",
+   "share": 1.0
+  },
+  {
+   "kind": "forfeit",
+   "rule": "f_conceded_5",
+   "gw": 18,
+   "entry_id": 55424,
+   "drafter": "Aidan",
+   "detail": "Ajayi (conceded 5)",
+   "share": 1.0
+  },
+  {
+   "kind": "forfeit",
+   "rule": "f_conceded_5",
+   "gw": 18,
+   "entry_id": 55426,
+   "drafter": "Dilan",
+   "detail": "Suzuki (conceded 5)",
+   "share": 1.0
+  },
+  {
+   "kind": "forfeit",
+   "rule": "f_four_carded",
+   "gw": 18,
+   "entry_id": 55424,
+   "drafter": "Aidan",
+   "detail": "4 carded: Ajayi, J.Timber, Caicedo, Mbeumo",
+   "share": 1.0
+  },
+  {
+   "kind": "forfeit",
+   "rule": "f_four_carded",
+   "gw": 18,
+   "entry_id": 55427,
+   "drafter": "Julius",
+   "detail": "6 carded: Kayode, F.Kad\u0131o\u011flu, Doku, Enzo, Maddison, Kostoulas",
+   "share": 1.0
+  },
+  {
+   "kind": "forfeit",
+   "rule": "f_missed_pen",
+   "gw": 18,
+   "entry_id": 55430,
+   "drafter": "Harry",
+   "detail": "B.Fernandes missed pen",
+   "share": 1.0
+  },
+  {
+   "kind": "forfeit",
+   "rule": "f_two_zero",
+   "gw": 18,
+   "entry_id": 55427,
+   "drafter": "Julius",
+   "detail": "Enzo 0, Maddison 0",
+   "share": 1.0
+  },
+  {
+   "kind": "prize",
+   "rule": "p_80_plus",
+   "gw": 18,
+   "entry_id": 55425,
+   "drafter": "Jono",
+   "detail": "83 pts",
+   "share": 1.0
+  },
+  {
+   "kind": "prize",
+   "rule": "p_mid_30",
+   "gw": 18,
+   "entry_id": 55428,
+   "drafter": "Bronson",
+   "detail": "MIDs 38 pts (Rogers 16, \u00d8degaard 4, Gomez 3, Alysson 1, Kluivert 14)",
+   "share": 1.0
+  },
+  {
+   "kind": "prize",
+   "rule": "p_mid_30",
+   "gw": 18,
+   "entry_id": 55425,
+   "drafter": "Jono",
+   "detail": "MIDs 35 pts (Hinshelwood 2, Semenyo 3, Rashford 14, Wirtz 16)",
+   "share": 1.0
+  },
+  {
+   "kind": "prize",
+   "rule": "p_three_12s",
+   "gw": 18,
+   "entry_id": 55425,
+   "drafter": "Jono",
+   "detail": "Justin 12, Rashford 14, Wirtz 16, Thiago 15",
    "share": 1.0
   }
  ],
